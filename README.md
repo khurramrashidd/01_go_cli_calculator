@@ -67,17 +67,8 @@ go run main.go
 
 ## 📸 Example
 
-```
-==== GO CLI CALCULATOR ====
-1. Add
-2. Subtract
-3. Multiply
-4. Divide
-Enter choice: 1
-Enter first number: 10
-Enter second number: 5
-Result: 15
-```
+<img width="897" height="296" alt="image" src="https://github.com/user-attachments/assets/711285f9-c0ab-458b-b359-78d08fd748e4" />
+
 
 ---
 
